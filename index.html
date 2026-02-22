@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Hello</title>
+</head>
+<body class="container mt-4">
+
+    <h1>Add an Electronic Product</h1>
+
+    <input type="text" id="name" placeholder="Enter a product" class="form-control mb-2">
+    <input type="number" id="price" placeholder="Enter the price" class="form-control mb-2">
+    <input type="text" id="cate" placeholder="Category" class="form-control mb-2">
+    <textarea id="desc" placeholder="Write a description" class="form-control mb-2"></textarea>
+
+    <button id="add" onclick="addProduct()" class="btn btn-primary w-100 mb-2">
+        Submit
+    </button>
+
+    <button id="update" onclick="finialUpdate()" class="btn btn-warning w-100 mb-3 d-none">
+        Update
+    </button>
+
+    <input type="text" oninput="searchProduct()" 
+           class="form-control mb-3" 
+           id="search" 
+           placeholder="Search by name">
+
+    <div class="table-responsive">
+        <table class="table table-striped text-center">
+            <thead class="table-dark">
+                <tr>
+                    <th>Id</th>
+                    <th>Name</th>
+                    <th>Price</th>
+                    <th>Category</th>
+                    <th>Description</th>
+                    <th colspan="2">Action</th>
+                </tr>
+            </thead>
+            <tbody id="table"></tbody>
+        </table>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
